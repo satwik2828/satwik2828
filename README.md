@@ -29,8 +29,8 @@ I’m pursuing a B.Tech in Computer Science and Engineering at **Aditya Universi
 
 | Platform | Current profile snapshot |
 |---|---:|
-| LeetCode | 317 problems solved · Rating: 1449 |
-| CodeChef | 358 problems solved · Rating: 1386 |
+| LeetCode | 441 problems solved · Rating: 1541 |
+| CodeChef | 514 problems solved · Rating: 1423 |
 | HackerRank | Problem Solving ⭐⭐⭐ · Java ⭐⭐⭐ · C ⭐⭐⭐⭐ |
 
 *Profile statistics change over time. Check the platforms for the latest numbers.*
